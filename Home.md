@@ -13,10 +13,10 @@
 ## WoW 增强插件
 
 ## 功能包含四大模块
-### WoWPlus: 系统功能增强
-### GamePlus: 常用功能
-### Tools: 工具合集
-### ChatButton: 聊天按钮和常用功能
+> ### WoWPlus: 系统功能增强
+> ### GamePlus: 常用功能
+> ### Tools: 工具合集
+> ### ChatButton: 聊天按钮和常用功能
 
 ## 下载
 ### https://www.curseforge.com/wow/addons/wowtools
