@@ -1,16 +1,22 @@
 # WoWTools_Chinese
-## WoW UI 中文化 (不完整)
+
+## WoW UI 中文化
+## 适应 欧服 中文化
 
 ## 下载
 ### https://www.curseforge.com/wow/addons/wowtoolschinese
 ### https://addons.wago.io/addons/wowtools-chinese
 
-## WIKI
-### https://github.com/husandro/WoWTools_Chinese/wiki/
+
+
 
 ***
-# WoWTools
-## WoW Plus插件
+# <WoWTools> Plus插件
+
+## 下载
+### https://www.curseforge.com/wow/addons/wowtools
+### https://addons.wago.io/addons/wowtools
+### https://github.com/husandro/WoWTools
 
 ## 功能包含四大模块
 ### WoWPlus: 系统功能增强
@@ -18,16 +24,8 @@
 ### Tools: 工具合集
 ### ChatButton: 聊天按钮和常用功能
 
-## 下载
-### https://www.curseforge.com/wow/addons/wowtools
-### https://addons.wago.io/addons/wowtools
-### https://github.com/husandro/WoWTools
-
 ## Wiki
 ### https://github.com/husandro/WoWTools/wiki
-## BBS
-### https://bbs.nga.cn/read.php?tid=34084034
 
-***
 ## wago.io 主页
 ### https://wago.io/p/husandro2
