@@ -24,7 +24,9 @@
 ### https://github.com/husandro/WoWTools
 
 ## Wiki
-## https://github.com/husandro/WoWTools/wiki
+### https://github.com/husandro/WoWTools/wiki
+## BBS
+### https://bbs.nga.cn/read.php?tid=34084034
 
 ***
 ## wago.io 主页
