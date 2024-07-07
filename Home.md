@@ -1,5 +1,5 @@
 # WoWTools_Chinese
-## WoW UI 中文化
+## WoW UI 中文化 (不完整)
 
 ## 下载
 ### https://www.curseforge.com/wow/addons/wowtoolschinese
