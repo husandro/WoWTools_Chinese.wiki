@@ -29,9 +29,6 @@
 >
 > ### <https://bbs.nga.cn/read.php?tid=34084034>
 
-
-***
-
 ***
 
 ![icon](https://private-user-images.githubusercontent.com/42209726/346324202-492105a5-2322-4deb-ac0c-f9ad9a0a963c.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjAzNDQ2ODgsIm5iZiI6MTcyMDM0NDM4OCwicGF0aCI6Ii80MjIwOTcyNi8zNDYzMjQyMDItNDkyMTA1YTUtMjMyMi00ZGViLWFjMGMtZjlhZDlhMGE5NjNjLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MDclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzA3VDA5MjYyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTRhMGIyMWU5MzMyYTAxYWQ4MjkwOTI0ZTdlNTY2ZjUxMmY0MmI2NjBiMmVmMWJjZWI3OGMyZDAzM2JlZjllNDEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.CTrtjZWv6dTDmsWDThHaxIKrxbDX_5mySy8imaH2JoY)
@@ -44,6 +41,7 @@
 > ### <https://www.curseforge.com/wow/addons/wowtoolschinese>
 >
 > ### <https://addons.wago.io/addons/wowtools-chinese>
+> ### <https://github.com/husandro/WoWTools_Chinese>
 
 ## WIKI
 >
