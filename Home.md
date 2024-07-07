@@ -1,19 +1,13 @@
 # WoWTools_Chinese
-
 ## WoW UI 中文化
-
 ## 下载
 ### https://www.curseforge.com/wow/addons/wowtoolschinese
 ### https://addons.wago.io/addons/wowtools-chinese
-
 ## WIKI
 ### https://github.com/husandro/WoWTools_Chinese/wiki/
 
-
-
 ***
 # <WoWTools> Plus插件
-
 ## 下载
 ### https://www.curseforge.com/wow/addons/wowtools
 ### https://addons.wago.io/addons/wowtools
@@ -27,9 +21,6 @@
 
 ## Wiki
 ## https://github.com/husandro/WoWTools/wiki
-
-
-
 
 ***
 ## wago.io 主页
