@@ -1,19 +1,3 @@
-# WoWTools_Chinese
->
-> ## WoW UI 中文化 (不完整)
-
-## 下载
-
-> ### <https://www.curseforge.com/wow/addons/wowtoolschinese>
->
-> ### <https://addons.wago.io/addons/wowtools-chinese>
-
-## WIKI
->
-> ### <https://github.com/husandro/WoWTools_Chinese/wiki/>
-
-***
-
 # WoWTools
 >
 > ## WoW 增强插件
@@ -43,6 +27,22 @@
 ## BBS
 >
 > ### <https://bbs.nga.cn/read.php?tid=34084034>
+
+***
+
+# WoWTools_Chinese
+>
+> ## WoW UI 中文化 (不完整)
+
+## 下载
+
+> ### <https://www.curseforge.com/wow/addons/wowtoolschinese>
+>
+> ### <https://addons.wago.io/addons/wowtools-chinese>
+
+## WIKI
+>
+> ### <https://github.com/husandro/WoWTools_Chinese/wiki/>
 
 ***
 
